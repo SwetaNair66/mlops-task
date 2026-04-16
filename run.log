@@ -1,0 +1,16 @@
+2026-04-16 11:47:07,639 [INFO] === Job started ===
+2026-04-16 11:47:07,643 [INFO] Config loaded — version=v1, seed=42, window=5
+2026-04-16 11:47:07,656 [INFO] Random seed set to 42
+2026-04-16 11:47:07,659 [ERROR] Job failed: Input file not found: data.csv
+2026-04-16 11:48:10,067 [INFO] === Job started ===
+2026-04-16 11:48:10,067 [INFO] Config loaded — version=v1, seed=42, window=5
+2026-04-16 11:48:10,082 [INFO] Random seed set to 42
+2026-04-16 11:48:10,106 [ERROR] Job failed: Missing required column: 'close'
+2026-04-16 11:51:55,241 [INFO] === Job started ===
+2026-04-16 11:51:55,241 [INFO] Config loaded — version=v1, seed=42, window=5
+2026-04-16 11:51:55,250 [INFO] Random seed set to 42
+2026-04-16 11:51:55,287 [INFO] Dataset loaded — 10000 rows
+2026-04-16 11:51:55,287 [INFO] Rolling mean computed with window=5
+2026-04-16 11:51:55,311 [INFO] Signal generated (1 if close > rolling_mean, else 0)
+2026-04-16 11:51:55,316 [INFO] Metrics — rows=9996, signal_rate=0.4991, latency_ms=72
+2026-04-16 11:51:55,317 [INFO] === Job completed successfully ===
